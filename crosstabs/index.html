@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-base="/fl/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cross-tabs · Forgotten Languages: a reading</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/fl/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fl/static/tokens.css">
+<link rel="stylesheet" href="/fl/static/site.css">
+<script type="module" src="/fl/static/search.js"></script>
+<script type="module" src="/fl/static/crosstabs.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="brand" href="/fl/"><span class="theirs">Forgotten Languages</span>: <span>a reading</span></a>
+<div class="search" role="search">
+<input type="search" id="q" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list" aria-label="Look up a name, a title or a post address" placeholder="Name, title or post address">
+<div id="found" role="listbox" aria-label="Results" hidden></div>
+<p class="sr" role="status" id="found-n"></p>
+</div><nav aria-label="Site">
+<a href="/fl/tags/">Tags</a>
+<a href="/fl/ciphers/">Ciphers</a>
+<a href="/fl/bylines/">Bylines</a>
+<a href="/fl/stones/">Stones</a>
+<a href="/fl/traits/">Traits</a>
+<a href="/fl/posts/">Posts</a>
+<a href="/fl/references/">References</a>
+<a href="/fl/crosstabs/" aria-current="page">Cross-tabs</a>
+<!-- <a href="/fl/about/">About</a> -->
+</nav>
+</header>
+<main id="main">
+<header class="lead">
+<h1>Cross-tabs</h1>
+<p>How often two names meet on one post. Each number opens those posts. Darker means a larger share of the row. The totals beside the names add up the row or column.</p>
+</header>
+<noscript><p>The tables need JavaScript. The same counts are on the page of each <a href="/fl/tags/">tag</a>, <a href="/fl/ciphers/">cipher</a> and <a href="/fl/bylines/">byline</a>.</p></noscript>
+<form class="controls" id="ct" hidden>
+<label><span>Rows and columns</span><select name="pair"></select></label>
+<label hidden><span>Row tags</span><select name="rowKind"></select></label>
+<label hidden><span>Column tags</span><select name="colKind"></select></label>
+<button type="button" id="flip">Swap</button>
+<label><span>Order</span><select name="order"><option value="">Largest first</option><option value="match">Matching names together</option><option value="name">By name</option></select></label>
+<input type="search" name="rows" aria-label="Rows containing" placeholder="Rows containing" autocomplete="off">
+<input type="search" name="cols" aria-label="Columns containing" placeholder="Columns containing" autocomplete="off">
+<label><span>Show as</span><select name="as"><option value="">Matrix</option><option value="list">List</option></select></label>
+</form>
+<p id="about" role="status"></p>
+<div id="matrix" tabindex="0" role="region" aria-label="Matrix"></div>
+</main>
+<footer>
+<p>Words in <span class="theirs">this ink</span> are the blog’s own. The rest is ours, and some of it is wrong.</p>
+<!-- <p><a href="/fl/about/">About</a> <a href="/fl/method/">Method</a> <a href="/fl/credits/">Credits</a></p> -->
+</footer>
+</body>
+</html>

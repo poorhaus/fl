@@ -1,0 +1,59 @@
+/* Everything that sets the look. The rule behind it: two inks and two faces.
+   "theirs" is what the blog wrote (violet, after the copying pencil; a flared sans).
+   "ours" is what we say (near-black; an old-style serif). Colour and face always mean that, and nothing else. */
+:root {
+  color-scheme: light dark;
+
+  --paper: light-dark(#f2f4f3, #101615);
+  --sheet: light-dark(#fafbfa, #161e1c);
+  --ours: light-dark(#16201d, #dbe3df);
+  --quiet: light-dark(#52605b, #98a7a1);
+  --line: light-dark(#cbd3cf, #2d3936);
+  --theirs: light-dark(#5a2ea6, #bfa7f7);
+  --theirs-quiet: light-dark(#6a47aa, #ad99dc);
+  --glow: light-dark(#e3d8f7, #3a2d5e);
+  --sorted: color-mix(in srgb, var(--quiet) 15%, transparent);
+  --sorted-head: color-mix(in srgb, var(--quiet) 28%, var(--paper));
+
+  /* Strongest to weakest, in the bars, the plots and the keys alike. What we know is in our ink, thinning out;
+     what we cannot read is still the blog's, so it keeps a pale shade of its own. The steps differ in lightness. */
+  --e-source: var(--ours);
+  --e-cipher: light-dark(#53625c, #93a49d);
+  --e-weak: light-dark(#6f7c77, #6f7f78);
+  --e-none: light-dark(#957dd2, #6b58a5);
+
+  /* The time of one byline and the time of several. They also differ in place: one is before the other. */
+  --era-single: var(--e-weak);
+  --era-named: light-dark(#94470c, #e8a35c);
+
+  --face-ours: "Iowan Old Style", "Palatino Linotype", Palatino, P052, "URW Palladio L", "Book Antiqua",
+    "Noto Serif", "Noto Naskh Arabic", "Noto Serif Hebrew", "Noto Serif Devanagari", Georgia, serif;
+  --face-theirs: Optima, Candara, "Noto Sans", "Segoe UI", "Noto Sans Arabic", "Noto Sans Hebrew",
+    "Noto Sans Devanagari", "Noto Sans Symbols 2", sans-serif;
+
+  --t-small: 0.84rem;
+  --t-row: 0.92rem;   /* rows of tables */
+  --t-body: 1.0625rem;
+  --t-read: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
+  --t-original: 1rem;
+  --t-h2: 1.2rem;
+  --t-h1: clamp(1.7rem, 1.2rem + 2.2vw, 2.7rem);
+  --lh: 1.5;
+  --lh-read: 1.62;
+
+  --s1: 0.25rem;
+  --s2: 0.5rem;
+  --s3: 1rem;
+  --s4: 1.75rem;
+  --s5: 3rem;
+  --s6: 5rem;
+
+  --measure: 36rem;   /* our reading */
+  --beside: 25rem;    /* the original next to it */
+  --page: 80rem;
+  --bar: 6rem;        /* a reading bar in a row */
+  --box: 19rem;       /* a list of cross-links before it scrolls */
+  --cell-w: 2.6rem;   /* cross-tab cells */
+  --cell-h: 1.7rem;
+  --cell-head: 14rem;
+}
